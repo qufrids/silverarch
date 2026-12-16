@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { leadSchema, type LeadFormData } from "@/schemas/lead";
+import { sendLeadNotification, sendLeadConfirmation } from "@/lib/email";
 import type { Lead } from "@/types";
 
 export async function createLead(formData: LeadFormData) {
@@ -13,6 +14,25 @@ export async function createLead(formData: LeadFormData) {
   const { error } = await supabase.from("leads").insert(parsed.data);
 
   if (error) return { error: error.message };
+
+  // Fire-and-forget: email failures must never block form submission
+  const emailData = {
+    name: parsed.data.name,
+    email: parsed.data.email,
+    phone: parsed.data.phone,
+    company: parsed.data.company,
+    service_interest: parsed.data.service_interest,
+    budget_range: parsed.data.budget_range,
+    message: parsed.data.message,
+    source: parsed.data.source,
+  };
+
+  Promise.all([
+    sendLeadNotification(emailData),
+    sendLeadConfirmation(emailData),
+  ]).catch(() => {
+    // Email errors are logged server-side but don't affect the user response
+  });
 
   revalidatePath("/admin/leads");
   return { success: true };

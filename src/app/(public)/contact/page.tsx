@@ -16,8 +16,8 @@ const contactInfo = [
   {
     icon: <Mail className="h-5 w-5" />,
     label: "Email Us",
-    value: "hello@silverarch.dev",
-    href: "mailto:hello@silverarch.dev",
+    value: "support@silverarch.llc",
+    href: "mailto:support@silverarch.llc",
     description: "We aim to respond within 24 hours.",
   },
   {

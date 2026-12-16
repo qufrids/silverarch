@@ -191,10 +191,10 @@ export default function TermsOfServicePage() {
               <p>
                 Email:{" "}
                 <a
-                  href="mailto:hello@silverarch.dev"
+                  href="mailto:support@silverarch.llc"
                   className="text-purple-400 underline"
                 >
-                  hello@silverarch.dev
+                  support@silverarch.llc
                 </a>
               </p>
             </div>

@@ -102,10 +102,10 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li>
                 <a
-                  href="mailto:hello@silverarch.dev"
+                  href="mailto:support@silverarch.llc"
                   className="transition-colors hover:text-foreground"
                 >
-                  hello@silverarch.dev
+                  support@silverarch.llc
                 </a>
               </li>
               <li>Remote &amp; Worldwide</li>

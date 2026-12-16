@@ -149,10 +149,10 @@ export default function PrivacyPolicyPage() {
             <p className="mt-3">
               To exercise any of these rights, please contact us at{" "}
               <a
-                href="mailto:hello@silverarch.dev"
+                href="mailto:support@silverarch.llc"
                 className="text-purple-400 underline"
               >
-                hello@silverarch.dev
+                support@silverarch.llc
               </a>
               .
             </p>
@@ -206,10 +206,10 @@ export default function PrivacyPolicyPage() {
               <p>
                 Email:{" "}
                 <a
-                  href="mailto:hello@silverarch.dev"
+                  href="mailto:support@silverarch.llc"
                   className="text-purple-400 underline"
                 >
-                  hello@silverarch.dev
+                  support@silverarch.llc
                 </a>
               </p>
             </div>
