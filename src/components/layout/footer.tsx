@@ -108,6 +108,14 @@ export function Footer() {
                   support@silverarch.llc
                 </a>
               </li>
+              <li>
+                <a
+                  href="mailto:derevolutuz@gmail.com"
+                  className="transition-colors hover:text-foreground"
+                >
+                  derevolutuz@gmail.com
+                </a>
+              </li>
               <li>Remote &amp; Worldwide</li>
             </ul>
           </div>
