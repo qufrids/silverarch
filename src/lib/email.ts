@@ -1,6 +1,11 @@
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+// Lazily instantiated so the missing key doesn't crash the module at build time
+function getResend() {
+  const key = process.env.RESEND_API_KEY;
+  if (!key) return null;
+  return new Resend(key);
+}
 
 const SUPPORT_EMAIL = "support@silverarch.llc";
 const FROM_EMAIL = "SilverArch <noreply@silverarch.llc>";
@@ -18,8 +23,6 @@ export interface LeadEmailData {
 
 /** Notify the team whenever a new lead submits the contact form */
 export async function sendLeadNotification(lead: LeadEmailData) {
-  if (!process.env.RESEND_API_KEY) return;
-
   const rows = [
     ["Name", lead.name],
     ["Email", lead.email],
@@ -39,6 +42,9 @@ export async function sendLeadNotification(lead: LeadEmailData) {
       </tr>`
     )
     .join("");
+
+  const resend = getResend();
+  if (!resend) return;
 
   await resend.emails.send({
     from: FROM_EMAIL,
@@ -110,7 +116,8 @@ export async function sendLeadNotification(lead: LeadEmailData) {
 
 /** Send an auto-confirmation to the customer so they know their message arrived */
 export async function sendLeadConfirmation(lead: LeadEmailData) {
-  if (!process.env.RESEND_API_KEY) return;
+  const resend = getResend();
+  if (!resend) return;
 
   await resend.emails.send({
     from: FROM_EMAIL,
