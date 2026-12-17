@@ -117,23 +117,59 @@ export function Footer() {
                 </a>
               </li>
               <li>Remote &amp; Worldwide</li>
+              <li className="mt-2 leading-relaxed not-italic">
+                Silver Arch LLC<br />
+                23038 Brooksbank Square<br />
+                Brambleton, VA 20148<br />
+                United States
+              </li>
             </ul>
           </div>
         </div>
 
         {/* Bottom */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 sm:flex-row">
-          <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} Silver Arch Ltd. All rights
-            reserved.
-          </p>
-          <div className="flex gap-6 text-sm text-muted-foreground">
-            <Link href="/privacy" className="hover:text-foreground">
-              Privacy Policy
-            </Link>
-            <Link href="/terms" className="hover:text-foreground">
-              Terms of Service
-            </Link>
+        <div className="mt-12 space-y-4 border-t border-border pt-8">
+          <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
+            <p className="text-sm text-muted-foreground">
+              &copy; {new Date().getFullYear()} Silver Arch LLC. All rights
+              reserved.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4 text-sm text-muted-foreground">
+              <Link href="/privacy" className="hover:text-foreground">
+                Privacy Policy
+              </Link>
+              <Link href="/terms" className="hover:text-foreground">
+                Terms of Service
+              </Link>
+              <Link href="/refund" className="hover:text-foreground">
+                Refund Policy
+              </Link>
+              <Link href="/shipping" className="hover:text-foreground">
+                Shipping &amp; Returns
+              </Link>
+            </div>
+          </div>
+          {/* Payment card logos */}
+          <div className="flex flex-wrap items-center justify-center gap-2 sm:justify-end">
+            <span className="text-xs text-muted-foreground">We accept:</span>
+            {/* Visa */}
+            <span className="inline-flex h-6 w-10 items-center justify-center rounded bg-[#1A1F71] text-[9px] font-bold italic tracking-wider text-white">
+              VISA
+            </span>
+            {/* Mastercard */}
+            <span className="relative inline-flex h-6 w-10 items-center justify-center overflow-hidden rounded bg-[#252525]">
+              <span className="absolute left-1 h-[18px] w-[18px] rounded-full bg-[#EB001B]" />
+              <span className="absolute right-1 h-[18px] w-[18px] rounded-full bg-[#F79E1B]" />
+            </span>
+            {/* Discover */}
+            <span className="inline-flex h-6 w-10 items-center justify-center gap-0.5 overflow-hidden rounded border border-border bg-white px-1">
+              <span className="text-[7px] font-bold leading-none text-[#231F20]">DISC</span>
+              <span className="inline-block h-3.5 w-3.5 shrink-0 rounded-full bg-[#F76F20]" />
+            </span>
+            {/* American Express */}
+            <span className="inline-flex h-6 w-10 items-center justify-center rounded bg-[#2E77BC] text-[8px] font-bold tracking-wide text-white">
+              AMEX
+            </span>
           </div>
         </div>
       </div>

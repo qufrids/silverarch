@@ -25,7 +25,7 @@ export default function PrivacyPolicyPage() {
               1. Introduction
             </h2>
             <p>
-              Silver Arch Ltd (&ldquo;SilverArch&rdquo;, &ldquo;we&rdquo;,
+              Silver Arch LLC (&ldquo;SilverArch&rdquo;, &ldquo;we&rdquo;,
               &ldquo;us&rdquo;, or &ldquo;our&rdquo;) is committed to
               protecting your personal information. This Privacy Policy explains
               what data we collect when you use our website (
@@ -88,13 +88,15 @@ export default function PrivacyPolicyPage() {
               4. Legal Basis for Processing
             </h2>
             <p>
-              Where applicable under UK GDPR / EU GDPR, we process your
-              personal data on the following legal bases:
+              We process your personal information in accordance with
+              applicable US privacy laws. We collect and use your data for
+              the following purposes:
             </p>
             <ul className="mt-3 list-disc space-y-2 pl-6">
               <li>
-                <strong className="text-foreground">Legitimate interests</strong>{" "}
-                — responding to business enquiries and improving our services.
+                <strong className="text-foreground">Business operations</strong>{" "}
+                — responding to enquiries and delivering services you have
+                requested.
               </li>
               <li>
                 <strong className="text-foreground">Contract performance</strong>{" "}
@@ -106,6 +108,11 @@ export default function PrivacyPolicyPage() {
                 you have explicitly opted in to marketing communications.
               </li>
             </ul>
+            <p className="mt-3">
+              If you are a California resident, you may have additional rights
+              under the California Consumer Privacy Act (CCPA). Please contact
+              us to exercise those rights.
+            </p>
           </section>
 
           <section>
@@ -202,8 +209,11 @@ export default function PrivacyPolicyPage() {
               contact us at:
             </p>
             <div className="mt-3 rounded-xl border border-border bg-card p-4 text-sm">
-              <p className="font-semibold text-foreground">Silver Arch Ltd</p>
-              <p>
+              <p className="font-semibold text-foreground">Silver Arch LLC</p>
+              <p>23038 Brooksbank Square</p>
+              <p>Brambleton, VA 20148</p>
+              <p>United States</p>
+              <p className="mt-2">
                 Email:{" "}
                 <a
                   href="mailto:support@silverarch.llc"

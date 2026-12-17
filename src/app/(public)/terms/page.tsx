@@ -32,7 +32,7 @@ export default function TermsOfServicePage() {
               >
                 silverarch.vercel.app
               </a>{" "}
-              or engaging Silver Arch Ltd for services, you agree to be bound
+              or engaging Silver Arch LLC for services, you agree to be bound
               by these Terms of Service. If you do not agree, please do not use
               our site or services.
             </p>
@@ -43,11 +43,13 @@ export default function TermsOfServicePage() {
               2. Services
             </h2>
             <p>
-              SilverArch provides digital agency services including, but not
-              limited to, web development, UI/UX design, e-commerce solutions,
-              and digital strategy. The scope, deliverables, timeline, and
-              pricing for each project are agreed in writing (via a proposal or
-              statement of work) before work begins.
+              SilverArch provides digital services including, but not limited
+              to, software development, website development, mobile application
+              development, SaaS development, UI/UX design, e-commerce
+              solutions, IT consultancy, SEO, and digital strategy. All
+              services are delivered digitally. The scope, deliverables,
+              timeline, and pricing for each project are agreed in writing (via
+              a proposal or statement of work) before work begins.
             </p>
           </section>
 
@@ -69,7 +71,8 @@ export default function TermsOfServicePage() {
                 2% per month on the outstanding balance.
               </li>
               <li>
-                All prices are quoted exclusive of VAT unless stated otherwise.
+                All prices are quoted in USD and are exclusive of applicable
+                taxes unless stated otherwise.
               </li>
             </ul>
           </section>
@@ -163,8 +166,10 @@ export default function TermsOfServicePage() {
             </h2>
             <p>
               These Terms are governed by and construed in accordance with the
-              laws of England and Wales. Any disputes shall be subject to the
-              exclusive jurisdiction of the courts of England and Wales.
+              laws of the Commonwealth of Virginia, United States, without
+              regard to its conflict of law provisions. Any disputes shall be
+              subject to the exclusive jurisdiction of the courts located in
+              Loudoun County, Virginia.
             </p>
           </section>
 
@@ -187,8 +192,11 @@ export default function TermsOfServicePage() {
               Questions about these Terms should be directed to:
             </p>
             <div className="mt-3 rounded-xl border border-border bg-card p-4 text-sm">
-              <p className="font-semibold text-foreground">Silver Arch Ltd</p>
-              <p>
+              <p className="font-semibold text-foreground">Silver Arch LLC</p>
+              <p>23038 Brooksbank Square</p>
+              <p>Brambleton, VA 20148</p>
+              <p>United States</p>
+              <p className="mt-2">
                 Email:{" "}
                 <a
                   href="mailto:support@silverarch.llc"

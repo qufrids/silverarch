@@ -1,4 +1,4 @@
-import { Mail, Globe, MessageSquare } from "lucide-react";
+import { Mail, Globe, MessageSquare, MapPin } from "lucide-react";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { GlowCard } from "@/components/shared/glow-card";
 import { ContactForm } from "@/components/forms/contact-form";
@@ -32,7 +32,14 @@ const contactInfo = [
     label: "Response Time",
     value: "Within 24 Hours",
     href: null,
-    description: "Monday to Friday, 9am – 6pm GMT.",
+    description: "Monday to Friday, 9am – 6pm ET.",
+  },
+  {
+    icon: <MapPin className="h-5 w-5" />,
+    label: "Business Address",
+    value: "23038 Brooksbank Square",
+    href: null,
+    description: "Brambleton, VA 20148, United States",
   },
 ];
 
